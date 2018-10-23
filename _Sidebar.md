@@ -2,7 +2,7 @@
   * [[FAQ]]
   * [[Troubleshooting]]
   * **Setting up development environment**
-    * [[Installing CLion]]
+    * [[Installing and Configuring CLion]]
     * [[Checkstyle with CLion]]
     * [[Code Conventions]]
     * [[Launching the exoskeleton]]
