@@ -9,4 +9,4 @@
   * **Using Git**
     * [[Beginner's Guide To Git]]
     * [[Git Cheat Sheet]]
-* [[Rejected or Rolled Back Features]]
+* [[Rejected Features]]
