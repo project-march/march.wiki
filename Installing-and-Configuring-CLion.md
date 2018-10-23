@@ -17,6 +17,9 @@
 
 If there are no errors and the run is successful, everything is set-up correctly!
 
-## Installing the Hatchery Plugin.
+## Installing the Hatchery Plugin
 It is advised to install the Hatchery Plugin as it has ROS support.  
 You can install Hatchery directly through the IDE, via `File | Settings | Plugins | Search for "hatchery"`.
+
+## Installing Cppcheck
+Cppcheck is a static analysis tool for Cpp. It is not automatically installed with CLion on Ubuntu, but you can manually install it with `sudo apt-get install cppcheck`. Please restart CLion for it to take effect.
