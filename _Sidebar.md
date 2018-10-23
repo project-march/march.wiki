@@ -3,7 +3,7 @@
   * [[Troubleshooting]]
   * **Setting up development environment**
     * [[Building with CLion]]
-    * [[Checkstyle with IntelliJ IDEA]]
+    * [[Checkstyle with CLion]]
     * [[Code Conventions]]
   * **Using Git**
     * [[Beginner's Guide To Git]]
