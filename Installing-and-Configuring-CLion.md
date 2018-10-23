@@ -2,8 +2,7 @@ For working with this project, CLion is our recommended IDE and the one used by 
 You are welcome to use any IDE you want, but we won't be available for troubleshooting if you have any problems with it. If you are convinced another IDE is superior in any way, feel free to write an installation guide for that IDE.
 
 ## Install CLion
-  * **Optional**: Apply for student license and sign in.
-  * Download clion and install.
+  * Download [CLion](https://www.jetbrains.com/clion/) and install.
 * Install compiler 
   * Open CLion.
   * `ctrl + alt + s` (open settings).
