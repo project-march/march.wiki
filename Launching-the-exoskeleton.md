@@ -1,5 +1,5 @@
 ## Getting started
-For working with this project, CLion is our recommended IDE and the one used by the developers. The free community edition has all the tools needed to contribute to this project. To install CLion, see [[Installing CLion]].
+For working with this project, CLion is our recommended IDE and the one used by the developers. The free community edition has all the tools needed to contribute to this project. To install CLion, see [[Installing and Configuring CLion]].
 
 ## Import the project
 Launch CLion, and create a new project by clicking on `Check out from Version Control`, and select `Git`.  
