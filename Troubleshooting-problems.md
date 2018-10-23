@@ -1,0 +1,2 @@
+If the project won't run for whatever reason, please try one of the solutions below to resolve the issue.  
+When nothing here works, feel free to submit an [issue](https://github.com/project-march/march-iv/issues/new)
