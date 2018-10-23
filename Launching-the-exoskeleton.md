@@ -1,3 +1,11 @@
+## Getting started
+For working with this project, CLion is our recommended IDE and the one used by the developers. The free community edition has all the tools needed to contribute to this project. To install CLion, see [[Installing CLion]].
+
+## Import the project
+Launch CLion, and create a new project by clicking on `Check out from Version Control`, and select `Git`.  
+If you want to create a Pull Request, please fork the repository at `https://github.com/project-march/march-iv` and clone your own fork.
+
+## Sourcing
 In order for catkin to know where your files are located, you have to provide a source. You do this with `source ~/path/to/the/repo/march-iv/march_ws/devel/setup.bash`.  
 This needs to be done for every new terminal you start, so it is advised to [add this command to your](https://answers.ros.org/question/87866/how-to-edit-the-bashrc-file/) `~/.bashrc`, which is ran every time a new terminal is started.
 
