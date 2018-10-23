@@ -1,0 +1,18 @@
+* Install CLion
+  * **Optional**: Apply for student license and sign in.
+  * Download clion and install.
+* Install compiler 
+  * Open CLion.
+  * `ctrl + alt + s` (open settings).
+  * Search for: `toolchains`.
+  * Select "MinGW" as environment.
+  * This is probably not installed, download and install this, restart CLion after the installation.
+  * If the path is not correct set this path to MinGW (this probably looks like `C:\Program Files (x86)\mingw-w64\i686-8.1.0-posix-dwarf-rt_v6-rev0\mingw32` )
+
+* Test if CLion and c++ work by creating and running a new project:
+  * Select in the top menu `File → New project → C++ Executable`.
+  * Click `Create`.
+  * In the bottom of the screen you see every thing loading.
+  * After this is done (without any errors) select in the top menu `Run → Run`.
+
+If there are no errors and the run is successful everything is set-up correctly!
