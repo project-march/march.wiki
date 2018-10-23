@@ -3,7 +3,7 @@
   * [[Troubleshooting]]
   * **Setting up development environment**
     * [[Installing CLion]]
-    * [[Building with CLion]]
+    * [[Launching the exoskeleton]]
     * [[Checkstyle with CLion]]
     * [[Code Conventions]]
   * **Using Git**
