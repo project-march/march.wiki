@@ -15,4 +15,4 @@
   * In the bottom of the screen you see every thing loading.
   * After this is done (without any errors) select in the top menu `Run → Run`.
 
-If there are no errors and the run is successful everything is set-up correctly!
+If there are no errors and the run is successful, everything is set-up correctly!
