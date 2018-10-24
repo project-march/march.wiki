@@ -3,7 +3,10 @@ For working with this project, CLion is our recommended IDE and the one used by 
 
 ## Import the project
 Launch CLion, and create a new project by clicking on `Check out from Version Control`, and select `Git`.  
-If you want to create a Pull Request, please fork the repository at `https://github.com/project-march/march-iv` and clone your own fork.
+If you want to create a Pull Request, please fork the repository at `https://github.com/project-march/march-iv` and clone your own fork. Run in the `march_main` directory of the project the following command in your terminal
+```
+catkin_make
+```
 
 ## Sourcing
 In order for catkin to know where your files are located, you have to provide a source. You do this with `source ~/path/to/the/repo/march-iv/march_ws/devel/setup.bash`.  
