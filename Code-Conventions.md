@@ -1,4 +1,6 @@
+On this page we list all the guidelines for programming style and good practices.
 
 ## Style Guide ##
 We are using the [default style guide](http://wiki.ros.org/CppStyleGuide) of ROS.
-This is the [google c++ style guide](https://google.github.io/styleguide/cppguide.html).
+This is based on the [google c++ style guide](https://google.github.io/styleguide/cppguide.html).
+
