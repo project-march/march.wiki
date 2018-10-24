@@ -7,6 +7,10 @@ If you want to create a Pull Request, please fork the repository at `https://git
 ```
 catkin_make
 ```
+This should build the project. After this run the next command to build the test framework
+```
+catkin_make tests
+```
 
 ## Sourcing
 In order for catkin to know where your files are located, you have to provide a source. You do this with `source ~/path/to/the/repo/march-iv/march_ws/devel/setup.bash`.  
@@ -20,3 +24,8 @@ source ~/path/to/the/repo/march-iv/march_ws/devel/setup.bash
 ```
 
 Put this in a `CLion.bash` file and make it executable with `sudo chmod +x CLion.bash`. After this you can [make it double-clickable](https://askubuntu.com/questions/138908/how-to-execute-a-script-just-by-double-clicking-like-exe-files-in-windows).
+
+## Creating Run configurations
+In CLion open `run configurations`. Create 2 run configurations, one to run ROS and the other one to run tests.
+* Click the `+` and create an `application`. The target and executable are `Exoskeleton`
+* Click the `+` and create an `Google Test`. The target  is `march_main-test`
