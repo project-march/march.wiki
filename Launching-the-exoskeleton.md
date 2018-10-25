@@ -28,4 +28,4 @@ Put this in a `CLion.bash` file and make it executable with `sudo chmod +x CLion
 ## Creating Run configurations
 In CLion open `run configurations`. Create 2 run configurations, one to run ROS and the other one to run tests.
 * Click the `+` and create an `application`. Set target and executable to `Exoskeleton`
-* Click the `+` and create an `Google Test`. Set target to `march_main-test`
+* Click the `+` and create a `Google Test`. Set target to `march_main-test`
