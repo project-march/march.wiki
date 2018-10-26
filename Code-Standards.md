@@ -1,4 +1,7 @@
-On this page we list all the guidelines for programming style and good practices.
+As we want our codebase to be futureproof, we have setup a strict build process that needs to be passed before code can be merged. The following checks are automatically run by Travis, and you can run them locally with the file `./build.sh`.
+
+## Tests
+We have many automated tests which can be c++ unit tests or integrated ros tests. Run these with `catkin_make run_tests`
 
 ## Style Guide ##
 We are using the [default style guide](http://wiki.ros.org/CppStyleGuide) of ROS.
