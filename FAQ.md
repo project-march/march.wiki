@@ -3,7 +3,7 @@
 - [Feature Requests](#feature-requests)
 
 ## Common Bugs
-See [[Troubleshooting problems]]
+See [[Troubleshooting]]
 
 ## Feature Requests
 See [[Rejected Features]]
