@@ -7,15 +7,7 @@ This is based on the [google c++ style guide](https://google.github.io/styleguid
 We strongly suggest you set this style guide in your IDE.
 
 ## CPPlint ##
-To install cpplint
-```
-sudo pip install cpplint
-```
+To run the cpplinter, run `catkin_make roslint_march_main`. It will notify you of all style violations.  
+Note that this check has to be passed in order to pass the Travis build!
 
-To run the style validation.
-```
-cpplint --filter=-build/include_subdir,-build/include --extension=cpp,h --recursive src/*/src/
-cpplint --filter=-build/include_subdir,-build/include --extension=cpp,h --recursive src/*/test/
-```
-
-TODO: Add the style check to travis
+If you disagree with any rule in the cpplinter, don't be afraid to contact us to discuss :)
