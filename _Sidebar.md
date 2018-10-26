@@ -3,6 +3,6 @@
   * [[Troubleshooting]]
   * **Setting up development environment**
     * [[Installing and Configuring CLion]]
-    * [[Code Standards]]
+    * [[Build Process]]
     * [[Launching the exoskeleton]]
 * [[Rejected Features]]
