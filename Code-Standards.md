@@ -7,7 +7,7 @@ We have many automated tests which can be c++ unit tests or integrated ros tests
 We are using the [default style guide](http://wiki.ros.org/CppStyleGuide) of ROS.
 This is based on the [google c++ style guide](https://google.github.io/styleguide/cppguide.html).
 
-We strongly suggest you set this style guide in your IDE.
+We strongly suggest you configure this style guide in your IDE.
 
 ## CPPlint ##
 To run the cpplinter, run `catkin_make roslint_march_main`. It will notify you of all style violations.  
