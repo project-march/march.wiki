@@ -25,8 +25,10 @@ You can install Hatchery directly through the IDE, via `File | Settings | Plugin
 
 ## Setup auto-formatting in CLion
 * Install clang-format with `sudo apt-get install -y clang-format-3.8`.
-* Follow the selected answer [here](https://stackoverflow.com/questions/34648255/using-clang-format-in-clion)
-* Optional: Add a keyboard shortcut if you like.
+* Go to `File->Preferences->Plugins` and search for `ClangFormatIJ`. Install this plugin.
+It installs the context menu to invoke locally installed clang-format for a file or for a selection.
+* Go to `Tools->clang-format` and change the `clang-format-binary` to `clang-format-3.8`.
+* Go to `Keymap->Plugins->ClangFormatIJ->Reformat Code with clang-format` and setup a keyboard shortcut.
 
 ## Set copyright header
 * `Settings -> Editor -> File and Code Templates`
