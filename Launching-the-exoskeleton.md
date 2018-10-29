@@ -12,19 +12,6 @@ This should build the project. After this run the next command to build the test
 catkin_make tests
 ```
 
-## Sourcing
-In order for catkin to know where your files are located, you have to provide a source. You do this with `source ~/path/to/the/repo/march-iv/march_ws/devel/setup.bash`.  
-This needs to be done for every new terminal you start, so it is advised to [add this command to your](https://answers.ros.org/question/87866/how-to-edit-the-bashrc-file/) `~/.bashrc`, which is ran every time a new terminal is started.
-
-Unfortunately, this is also needed before you launch CLion. We provide a quick launchscript so you don't have to do it manually:
-
-```
-source ~/path/to/the/repo/march-iv/march_ws/devel/setup.bash
-~/path/to/clion/clion-2018.2.4/bin/clion.sh
-```
-
-Put this in a `CLion.bash` file and make it executable with `sudo chmod +x CLion.bash`. After this you can [make it double-clickable](https://askubuntu.com/questions/138908/how-to-execute-a-script-just-by-double-clicking-like-exe-files-in-windows).
-
 ## Creating Run configurations
 In CLion open `run configurations`. Create 2 run configurations, one to run ROS and the other one to run tests.
 * Click the `+` and create an `application`. Set target and executable to `Exoskeleton`
