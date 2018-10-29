@@ -37,12 +37,13 @@ Your code is now properly formatted when you trigger your shortcut!
 * `Settings -> Editor -> File and Code Templates`
 * Select Scheme: `Project`
 * Go to the `Includes` tab and select the `C File Header`
-* Set the following code:
+* Replace content with the following code:
 
 ```
 #if ($HEADER_COMMENTS)
 // Copyright $YEAR Project March.
 #end
+
 ```
 
 * `Apply` and click `OK`
