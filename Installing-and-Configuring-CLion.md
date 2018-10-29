@@ -33,7 +33,7 @@ You can install Hatchery directly through the IDE, via `File | Settings | Plugin
 * Select Scheme: `Project`
 * Go to the `Includes` tab and select the `C File Header`
 * Set the following code:
-`#if ($HEADER_COMMENTS)
-// Copyright $YEAR Project March.
-#end
-`
+`#if ($HEADER_COMMENTS)`
+`// Copyright $YEAR Project March.`
+`#end`
+* `Apply` and click `OK`
