@@ -23,10 +23,10 @@ If there are no errors and the run is successful, everything is set-up correctly
 It is advised to install the Hatchery Plugin as it has ROS support.  
 You can install Hatchery directly through the IDE, via `File | Settings | Plugins | Search for "hatchery"`.
 
-## Set Style Guide
-* Select in the top menu `Settings -> Editor -> Code Style -> C/C++`
-* Select at the top right `Set from... -> Predefined Style -> Google` 
-* `Apply` and click `OK`
+## Setup auto-formatting in CLion
+* Install clang-format with `sudo apt-get install -y clang-format-3.8`.
+* Follow the selected answer [here](https://stackoverflow.com/questions/34648255/using-clang-format-in-clion)
+* Optional: Add a keyboard shortcut if you like.
 
 ## Set copyright header
 * `Settings -> Editor -> File and Code Templates`
@@ -34,8 +34,10 @@ You can install Hatchery directly through the IDE, via `File | Settings | Plugin
 * Go to the `Includes` tab and select the `C File Header`
 * Set the following code:
 
-`#if ($HEADER_COMMENTS)`
-`// Copyright $YEAR Project March.`
-`#end`
+```
+#if ($HEADER_COMMENTS)
+// Copyright $YEAR Project March.
+#end
+```
 
 * `Apply` and click `OK`
