@@ -27,6 +27,3 @@ You can install Hatchery directly through the IDE, via `File | Settings | Plugin
 * Select in the top menu `Settings -> Editor -> Code Style -> C/C++`
 * Select at the top right `Set from... -> Predefined Style -> Google` 
 * `Apply` and click `OK`
-
-## Installing Cppcheck
-Cppcheck is a static analysis tool for Cpp. It is not automatically installed with CLion on Ubuntu, but you can manually install it with `sudo apt-get install cppcheck`. Please restart CLion for it to take effect.
