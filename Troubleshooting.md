@@ -2,6 +2,6 @@ If the project won't run for whatever reason, please try one of the solutions be
 When nothing here works, feel free to submit an [issue](https://github.com/project-march/march-iv/issues/new)
 
 ## Missing Findcatkin.cmake
-error: By not providing "Findcatkin.cmake" in CMAKE_MODULE_PATH this project has asked CMake to find a package configuration file provided by "catkin", but CMake did not find one.
+Error: By not providing "Findcatkin.cmake" in CMAKE_MODULE_PATH this project has asked CMake to find a package configuration file provided by "catkin", but CMake did not find one.
 
 This means you probably didn't [source](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment) ROS. If this is in CLion, you should launch CLion [this](https://github.com/project-march/march-iv/wiki/Build-Process#sourcing) way. 
