@@ -27,3 +27,13 @@ You can install Hatchery directly through the IDE, via `File | Settings | Plugin
 * Select in the top menu `Settings -> Editor -> Code Style -> C/C++`
 * Select at the top right `Set from... -> Predefined Style -> Google` 
 * `Apply` and click `OK`
+
+## Set copyright header
+* `Settings -> Editor -> File and Code Templates`
+* Select Scheme: `Project`
+* Go to the `Includes` tab and select the `C File Header`
+* Set the following code:
+`#if ($HEADER_COMMENTS)
+// Copyright $YEAR Project March.
+#end
+`
