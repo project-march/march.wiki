@@ -30,6 +30,8 @@ It installs the context menu to invoke locally installed clang-format for a file
 * Go to `Tools->clang-format` and change the `clang-format-binary` to `clang-format-3.8`.
 * Go to `Keymap->Plugins->ClangFormatIJ->Reformat Code with clang-format` and setup a keyboard shortcut.
 
+Your code is now properly formatted when you trigger your shortcut!
+
 ## Set copyright header
 * `Settings -> Editor -> File and Code Templates`
 * Select Scheme: `Project`
