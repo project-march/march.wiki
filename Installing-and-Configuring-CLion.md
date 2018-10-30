@@ -40,8 +40,8 @@ Your code is now properly formatted when you trigger your shortcut!
 * Replace the content with the following code:
 ```
 #parse("C File Header.h")
-#[[#ifndef]]# MARCH_WS_SRC_MARCH_MAIN_SRC_[directory]_${NAME}_H_
-#[[#define]]# MARCH_WS_SRC_MARCH_MAIN_SRC_[directory]_${NAME}_H_
+#[[#ifndef]]# ${INCLUDE_GUARD}
+#[[#define]]# ${INCLUDE_GUARD}
 
 ${NAMESPACES_OPEN}
 
@@ -51,7 +51,8 @@ class ${NAME} {
 
 ${NAMESPACES_CLOSE}
 
-#[[#endif]]#  // MARCH_WS_SRC_MARCH_MAIN_SRC_[directory]_${NAME}_H_
+#[[#endif]]#  // ${INCLUDE_GUARD}
+
 ```
 * Click `Apply`
 * Go to the `Includes` tab and select the `C File Header`
@@ -63,5 +64,3 @@ ${NAMESPACES_CLOSE}
 
 ```
 * `Apply` and click `OK`
-
-Unfortunately we coudn't find a [Template Variable](https://www.jetbrains.com/help/clion/file-template-variables.html#custom_template_variables) for directory. Therefore, you need to manually set the directory on the [directory] place. This way the include guard is according to the ROS style guide.
