@@ -63,4 +63,5 @@ ${NAMESPACES_CLOSE}
 
 ```
 * `Apply` and click `OK`
+
 Unfortunately we coudn't find a [Template Variable](https://www.jetbrains.com/help/clion/file-template-variables.html#custom_template_variables) for directory. Therefore, you need to manually set the directory on the [directory] place. This way the include guard is according to the ROS style guide.
