@@ -33,17 +33,34 @@ It installs the context menu to invoke locally installed clang-format for a file
 
 Your code is now properly formatted when you trigger your shortcut!
 
-## Set copyright header
+## Set copyright header and include guard
 * `Settings -> Editor -> File and Code Templates`
 * Select Scheme: `Project`
+* Select `C++ Class Header`` under the `files` tab
+* Replace the content with the following code:
+```
+#parse("C File Header.h")
+#[[#ifndef]]# MARCH_WS_SRC_MARCH_MAIN_SRC_[directory]_${NAME}_H_
+#[[#define]]# MARCH_WS_SRC_MARCH_MAIN_SRC_[directory]_${NAME}_H_
+
+${NAMESPACES_OPEN}
+
+class ${NAME} {
+
+};
+
+${NAMESPACES_CLOSE}
+
+#[[#endif]]#  // MARCH_WS_SRC_MARCH_MAIN_SRC_[directory]_${NAME}_H_
+```
+* Click `Apply`
 * Go to the `Includes` tab and select the `C File Header`
 * Replace content with the following code:
-
 ```
 #if ($HEADER_COMMENTS)
 // Copyright $YEAR Project March.
 #end
 
 ```
-
 * `Apply` and click `OK`
+Unfortunately we coudn't find a [Template Variable](https://www.jetbrains.com/help/clion/file-template-variables.html#custom_template_variables) for directory. Therefore, you need to manually set the directory on the [directory] place. This way the include guard is according to the ROS style guide.
