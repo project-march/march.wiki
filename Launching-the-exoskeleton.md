@@ -4,7 +4,7 @@ This tutorial will show you how to run the exoskeleton on a fresh Ubuntu 16.04 m
 # Requirements
 - Ubuntu 16.04
 - Experience with Ubuntu and entering terminal commands
-- Git installed (`sudo apt-get install git`)
+- Git (`sudo apt-get install git`)
 
 ## Installing ROS
 We use ROS Kinetic to connect the different parts of the robot.  
