@@ -1,5 +1,10 @@
 ## Getting started
-This tutorial will guide you from st
+This tutorial will show you how to run the exoskeleton on a fresh Ubuntu 16.04 machine.
+
+# Requirements
+- Ubuntu 16.04
+- Experience with Ubuntu and entering terminal commands
+- Git installed (`sudo apt-get install git`)
 
 ## Installing ROS
 We use ROS Kinetic to connect the different parts of the robot.  
@@ -20,14 +25,15 @@ git clone https://github.com/project-march/march-iv
 **Note**: If you want to create a Pull Request, please fork the repository at `https://github.com/project-march/march-iv` and clone your own fork.
 
 ## Build the project
-To build the source files, we now have to run the following command in the terminal. This turns our source files into a program runable by ROS. We achieve this by entering the following command in the `march_main` directory of the project.
+The following commands builds our source files into a program runnable by ROS. Enter it in the `march_main` directory of the project.
 ```
+cd ~/path/to/your/repo/march-iv/march_ws
 catkin_make
 ```
 
 ## Sourcing our source files
-In order for catkin to know where your files are located, you have to provide a source. You do this with `source ~/path/to/the/repo/march-iv/march_ws/devel/setup.bash`.  
-This needs to be done for every new terminal you start, so it is advised to [add this command to your](https://answers.ros.org/question/87866/how-to-edit-the-bashrc-file/) `~/.bashrc`, which is ran every time a new terminal is started.
+In order for catkin to know where your files are located, you have to provide a source. You do this with `source ~/path/to/the/your/march-iv/march_ws/devel/setup.bash`.  
+This needs to be done for every new terminal you open, so it is advised to [add this command to your](https://answers.ros.org/question/87866/how-to-edit-the-bashrc-file/) `~/.bashrc`, which is a script ran every time a new terminal is started.
 
 ## ROS launch
 Run the following command in a sourced terminal:
