@@ -1,4 +1,9 @@
-As we want our codebase to be futureproof, we have setup a strict build process that needs to be passed before code can be merged. The following checks are automatically run by Travis, and you can run them locally with the file `./build.sh`. If your changes pass this check, it is nearly guaranteed to pass the Travis build.
+## Motivation
+
+As we want our code base to be future-proof, we have setup a strict build process that needs to be passed before code can be merged. This way we can ensure the `develop` branch always works as expected.
+
+# Automated checks
+The following checks are automatically run by Travis, and you can run them locally with the file `./build.sh`. If your changes pass this check, it is nearly guaranteed to pass the Travis build.
 
 ## Travis
 Travis is a tool which validates the builds process by installing ROS on a fresh machine and running all tests/checks to see if changes don't break the code.
