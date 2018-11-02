@@ -6,7 +6,7 @@ This wiki is used to answer commonly-asked questions about our project.
 In the sidebar on the right you can find links to all the developer documentation. 
 
 ## FAQ
-If you have any questions, please refer to the [FAQ]. It contains the most frequently asked questions.
+If you have any questions, please refer to the [[FAQ]]. It contains the most frequently asked questions.
 
 ## Launching the exoskeleton
 If you are interested in launching the exoskeleton, please check the tutorial "[Launching the exoskeleton]"
