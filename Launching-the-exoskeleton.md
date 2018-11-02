@@ -1,5 +1,13 @@
 ## Getting started
-For working with this project, CLion is our recommended IDE and the one used by the developers. The free community edition has all the tools needed to contribute to this project. To install CLion, see [[Installing and Configuring CLion]].
+This tutorial will guide you from st
+
+## Installing ROS
+We use ROS Kinetic to connect the different parts of the robot.  
+Follow steps 1.2-1.5 from this tutorial on how to install ROS Kinetic (make sure to only install **ROS-Desktop**):
+
+http://wiki.ros.org/kinetic/Installation/Ubuntu
+
+Run `source /opt/ros/kinetic/setup.bash` to tell ROS where to look.
 
 ## Import the project
 Launch CLion, and create a new project by clicking on `Check out from Version Control`, and select `Git`.  
