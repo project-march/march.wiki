@@ -2,7 +2,6 @@
 For working with this project, CLion is our recommended IDE and the one used by the developers. The free community edition has all the tools needed to contribute to this project.  
 You are welcome to use any IDE you want, but we won't be available for troubleshooting if you have any problems with it. If you are convinced another IDE is superior in any way, feel free to write an installation guide for that IDE.
 
-
 ## Install CLion
   * Download [CLion](https://www.jetbrains.com/clion/) and install.
 * Install compiler 
@@ -14,6 +13,13 @@ You are welcome to use any IDE you want, but we won't be available for troublesh
   * If the path is not correct set this path to MinGW (this probably looks like `C:\Program Files (x86)\mingw-w64\i686-8.1.0-posix-dwarf-rt_v6-rev0\mingw32` )
 
 If there are no errors and the run is successful, everything is set-up correctly!
+
+## Fork the repository
+Launch CLion, and create a new project by clicking on `Check out from Version Control`, and select `Git`.  
+If you want to create a Pull Request, please fork the repository at `https://github.com/project-march/march-iv` and clone your own fork. Run in the `march_main` directory of the project the following command in your terminal
+```
+catkin_make
+```
 
 ## Installing the Hatchery Plugin
 It is advised to install the Hatchery Plugin as it has ROS support.  
@@ -64,10 +70,3 @@ ${NAMESPACES_CLOSE}
 
 ```
 * `Apply` and click `OK`
-
-## Fork the repository
-Launch CLion, and create a new project by clicking on `Check out from Version Control`, and select `Git`.  
-If you want to create a Pull Request, please fork the repository at `https://github.com/project-march/march-iv` and clone your own fork. Run in the `march_main` directory of the project the following command in your terminal
-```
-catkin_make
-```
