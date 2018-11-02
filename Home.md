@@ -2,8 +2,7 @@
 
 ## Welcome to the [Project March](https://www.projectmarch.nl/en/project-march) wiki!
 
-This wiki is used to answer commonly-asked questions about our project.  
-In the sidebar on the right you can find links to all the developer documentation. 
+This wiki contains all required knowledge to launch and develop our exoskeleton. Check the sidebar for topics of interest and don't be afraid to contact at `tech@projectmarch.nl` if you have any questions, suggestions or remarks!
 
 ## FAQ
 If you have any questions, please refer to the [[FAQ]]. It contains the most frequently asked questions.
