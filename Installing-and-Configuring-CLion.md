@@ -1,5 +1,7 @@
+## Motivation
 For working with this project, CLion is our recommended IDE and the one used by the developers. The free community edition has all the tools needed to contribute to this project.  
 You are welcome to use any IDE you want, but we won't be available for troubleshooting if you have any problems with it. If you are convinced another IDE is superior in any way, feel free to write an installation guide for that IDE.
+
 
 ## Install CLion
   * Download [CLion](https://www.jetbrains.com/clion/) and install.
@@ -10,12 +12,6 @@ You are welcome to use any IDE you want, but we won't be available for troublesh
   * Select "MinGW" as environment.
   * This is probably not installed, download and install this, restart CLion after the installation.
   * If the path is not correct set this path to MinGW (this probably looks like `C:\Program Files (x86)\mingw-w64\i686-8.1.0-posix-dwarf-rt_v6-rev0\mingw32` )
-
-* Test if CLion and C++ work by creating and running a new project:
-  * Select in the top menu `File → New project → C++ Executable`.
-  * Click `Create`.
-  * In the bottom of the screen you see every thing loading.
-  * After this is done (without any errors) select in the top menu `Run → Run`.
 
 If there are no errors and the run is successful, everything is set-up correctly!
 
