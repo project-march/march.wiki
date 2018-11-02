@@ -6,13 +6,13 @@ This tutorial will show you how to run the exoskeleton on a fresh Ubuntu 16.04 m
 - Experience with Ubuntu and entering terminal commands
 - Git (`sudo apt-get install git`)
 
-## Installing ROS
+## Install ROS
 We use ROS Kinetic to connect the different parts of the robot.  
 Follow steps 1.2-1.5 from this tutorial on how to install ROS Kinetic (make sure to only install **ROS-Desktop**):
 
 http://wiki.ros.org/kinetic/Installation/Ubuntu
 
-### Sourcing ROS
+### Source ROS
 Enter `source /opt/ros/kinetic/setup.bash` to tell ROS where to look.
 
 ## Import the project
@@ -31,11 +31,11 @@ cd ~/path/to/your/repo/march-iv/march_ws
 catkin_make
 ```
 
-## Sourcing our source files
+## Source our source files
 In order for catkin to know where your files are located, you have to provide a source. You do this with `source ~/path/to/the/your/march-iv/march_ws/devel/setup.bash`.  
 This needs to be done for every new terminal you open, so it is advised to [add this command to your](https://answers.ros.org/question/87866/how-to-edit-the-bashrc-file/) `~/.bashrc`, which is a script ran every time a new terminal is started.
 
-## ROS launch
+## launch ROS
 Run the following command in a sourced terminal:
 ```
 roslaunch march_main main.launch
