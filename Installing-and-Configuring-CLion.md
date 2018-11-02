@@ -20,6 +20,8 @@ It is advised to install the Hatchery Plugin as it has ROS support.
 You can install Hatchery directly through the IDE, via `File | Settings | Plugins | Search for "hatchery"`.
 
 ## Setup auto-formatting in CLion
+Setting up a shortcut for auto-formatting code will save time when developing the exoskeleton. The styleguide check is mandatory for passing the build process.
+
 * Install clang-format with `sudo apt-get install -y clang-format-3.8`.
 * Go to `File->Preferences->Plugins` and search for `ClangFormatIJ`. Install this plugin.
 It installs the context menu to invoke locally installed clang-format for a file or for a selection.
@@ -30,6 +32,8 @@ It installs the context menu to invoke locally installed clang-format for a file
 Your code is now properly formatted when you trigger your shortcut!
 
 ## Set copyright header and include guard
+A copyright header in each file is mandatory to pass the build process.
+
 * `Settings -> Editor -> File and Code Templates`
 * Select Scheme: `Project`
 * Select `C++ Class Header`` under the `files` tab
