@@ -64,3 +64,10 @@ ${NAMESPACES_CLOSE}
 
 ```
 * `Apply` and click `OK`
+
+## Fork the repository
+Launch CLion, and create a new project by clicking on `Check out from Version Control`, and select `Git`.  
+If you want to create a Pull Request, please fork the repository at `https://github.com/project-march/march-iv` and clone your own fork. Run in the `march_main` directory of the project the following command in your terminal
+```
+catkin_make
+```
