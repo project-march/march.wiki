@@ -32,3 +32,8 @@ source ~/path/to/the/repo/march-iv/march_ws/devel/setup.bash
 
 Put this in a `CLion.bash` file and make it executable with `sudo chmod +x CLion.bash`. After this you can [make it double-clickable](https://askubuntu.com/questions/138908/how-to-execute-a-script-just-by-double-clicking-like-exe-files-in-windows).
 
+## Creating Run configurations
+In CLion open `run configurations`. Create 2 run configurations, one to run ROS and the other one to run tests.
+* Click the `+` and create an `application`. Set target and executable to `Exoskeleton`
+* Click the `+` and create a `Google Test`. Set target to `march_main-test`
+
