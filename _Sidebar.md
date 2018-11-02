@@ -1,8 +1,9 @@
 # Table of Contents
   * [[FAQ]]
   * [[Troubleshooting]]
-  * **Setting up development environment**
+  * **User guides**
+    * [[Launching the exoskeleton]]
+  * **Developer guides**
     * [[Installing and Configuring CLion]]
     * [[Build Process]]
-    * [[Launching the exoskeleton]]
 * [[Rejected Features]]
