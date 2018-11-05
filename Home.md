@@ -8,7 +8,7 @@ This wiki contains all required knowledge to launch and develop our exoskeleton.
 If you have any questions, please refer to the [[FAQ]]. It contains the most frequently asked questions.
 
 ## Launching the exoskeleton
-If you are interested in launching the exoskeleton, please check the tutorial "[Launching the exoskeleton]"
+If you are interested in launching the exoskeleton, please check the tutorial [[Launching the exoskeleton]].
 
 ## Developing the exoskeleton
 **NOTE: As our exoskeleton is still in the very, very early phases of development, we are currently not accepting contributions for the community. When we release more of a stable code-base we will gladly involve the community into our project!**
