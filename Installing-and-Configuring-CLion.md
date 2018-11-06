@@ -49,7 +49,7 @@ You can install Hatchery directly through the IDE, via `File | Settings | Plugin
 Setting up a shortcut for auto-formatting code will save time when developing the exoskeleton. The styleguide check is mandatory for passing the build process.
 
 * Install clang-format with `sudo apt-get install -y clang-format-3.8`.
-* Go to `File->Preferences->Plugins` and search for `ClangFormatIJ`. Install this plugin.
+* Go to `File->Settings->Preferences->Plugins` and search for `ClangFormatIJ`. Install this plugin.
 It installs the context menu to invoke locally installed clang-format for a file or for a selection.
 * Go to `Tools->clang-format` and change the `clang-format-binary` to `clang-format-3.8`.
 * The path can stay empty.
