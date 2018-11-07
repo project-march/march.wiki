@@ -1,5 +1,5 @@
 ## Gazebo
-The package `march_gazebo` spawns a robot in gazebo. This robot is based on the description model. Gazebo is ROS compatible simulation software. We can use this to simulate the exoskeleton in a real world with physics. Sensors and actuators can be modeled.
+The package `march_gazebo` spawns a robot in [Gazebo](http://gazebosim.org/). This robot is based on the description model. Gazebo is ROS compatible simulation software. We can use this to simulate the exoskeleton in a real world with physics. Sensors and actuators can be modeled.
 
 ## Description URDF
 The package `march_description` describes the robot model. This is done with a [xacro](http://wiki.ros.org/xacro) file which converts to a [URDF](http://wiki.ros.org/urdf).
