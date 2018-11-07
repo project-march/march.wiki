@@ -7,7 +7,7 @@ Information that you never need to see if the system is working properly.
 - Time spent processing a certain function.
 
 ## INFO
-Small amounts of information that may be useful to a user, even if the system is working correctly.
+Information that may be useful to a user, even if the system is working correctly.
 - Node initialized.
 - Started advertising on topic X with message type Y.
 - A state in the statemachine has changed.
