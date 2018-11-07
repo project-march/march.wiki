@@ -12,7 +12,7 @@ The rqt plugins are divided into multiple perspectives that each have a specific
 This display contains all relevant information regarding the status of ros:
 - Node graph contains an overview of all ros nodes and how they communicate.
 - The console displays all ros_debug messages. For the meaning of the serverity levels, please check [[Log severity levels]]
-- Topic monitor allows you to view live which messages are being send on a topic.
+- Topic monitor allows you to view in real-time which messages are being send on a topic.
 - Service and Message type browser let you easily check how the custom messages and services are configured, what their requests and responses are.
 - Process monitor shows the performance of each node, how much CPU and memory it takes.
 ![ros_status](https://i.imgur.com/BCDZ8bw.png)
