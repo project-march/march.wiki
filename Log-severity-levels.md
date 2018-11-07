@@ -14,7 +14,7 @@ Small amounts of information that may be useful to a user, even if the system is
 
 ## WARN
 Information that the user may find alarming, and may affect the output of the application, but is part of the expected working of the system.
-- Could not load configuration file from <path>. Using defaults.
+- Could not load configuration file from \<path\>. Using defaults.
 - Desired torque exceeds maximum torque, maximum torque is applied instead.
 - Joint angle soft-limit is reached.
 
