@@ -5,6 +5,8 @@
     * [[Launching the exoskeleton]]
     * [[rqt for ros visualization]]
   * **Developer guides**
-    * [[Installing and Configuring CLion]]
-    * [[Build Process]]
+    * **Starting out**
+      * [[Installing and Configuring CLion]]
+      * [[Build Process]]
+    * [[Log severity levels]]
 * [[Rejected Features]]
