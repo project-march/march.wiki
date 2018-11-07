@@ -8,7 +8,7 @@ The package `march_description` describes the robot model. This is done with a [
 The package `march_control` is responsible for controlling the joints. This can be connected with the Gazebo simulation or with the real exoskeleton. This packages uses `ros_control`. Different control types are supported such as `effort_control` and `position_control`.
 
 ### Launch ROS Control
-march_control.launch should always be launched to control the joints. Launching march_rqt.launch in addition allows you to publish input for the controller.  
+`roslaunch march_control march_control.launch` should always be launched to control the joints. Running `roslaunch march_control march_rqt.launch` in addition allows you to publish input for the controller.  
 
 ## Install
 @todo test if this is needed
