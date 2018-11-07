@@ -26,7 +26,7 @@ Something serious (but recoverable) has gone wrong.
 
 
 ## FATAL
-Something unrecoverable has happened. Examples:
+Something unrecoverable has happened.
 - Motors have caught fire!
 - Joint angle hard-limit is reached.
 - Battery is at 3%, shutting down...
