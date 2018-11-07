@@ -1,0 +1,15 @@
+## Gazebo
+The package `march_gazebo` spawns a robot in gazebo. This robot is based on the description model. Gazebo is ROS compatible simulation software. We can use this to simulate the exoskeleton in a real world with physics. Sensors and actuators can be modeled.
+
+## Description URDF
+The package `march_description` describes the robot model. This is done with a [xacro](http://wiki.ros.org/xacro) file which converts to a [URDF](http://wiki.ros.org/urdf).
+
+## ROS Control
+The package `march_control` is responsible for controlling the joints. This can be connected with the Gazebo simulation or with the real exoskeleton. This packages uses `ros_control`. Different control types are supported such as `effort_control` and `position_control`.
+
+### Launch ROS Control
+march_control.launch should always be launched to control the joints. Launching march_rqt.launch in addition allows you to publish input for the controller.  
+
+## Install
+@todo test if this is needed
+`sudo apt-get install ros-kinetic-ros-control ros-kinetic-ros-controllers`
