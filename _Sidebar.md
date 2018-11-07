@@ -4,6 +4,7 @@
   * **User guides**
     * [[Launching the exoskeleton]]
     * [[rqt for ros visualization]]
+    * [[Gazebo simulation]]
   * **Developer guides**
     * **Starting out**
       * [[Installing and Configuring CLion]]
