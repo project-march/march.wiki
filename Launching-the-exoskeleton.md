@@ -15,6 +15,11 @@ http://wiki.ros.org/kinetic/Installation/Ubuntu
 ### Source ROS
 Enter `source /opt/ros/kinetic/setup.bash` to tell ROS where to look.
 
+## Install Additional Dependencies
+Run this command in a terminal:
+```
+sudo apt-get install ros-kinetic-ros-control ros-kinetic-ros-controllers ros-kinetic-gazebo-ros-control
+```
 ## Import the project
 To obtain a copy of the source code locally, clone the repository with Git.
 
