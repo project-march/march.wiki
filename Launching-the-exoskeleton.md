@@ -40,5 +40,8 @@ Run the following command in a sourced terminal:
 ```
 roslaunch march_main main.launch
 ```
-
+In addition you can run the simulation. Run in another sourced terminal the following command:
+```
+roslaunch march_gazebo march_world.launch
+```
 Congratulations! You should now have a working simulation of our exoskeleton!
