@@ -1,3 +1,9 @@
+## Install
+To to control gazebo, install the following packages. 
+```
+sudo apt-get install ros-kinetic-ros-control ros-kinetic-ros-controllers ros-kinetic-gazebo-ros-control
+```
+
 ## Gazebo
 The package `march_gazebo` spawns a robot in [Gazebo](http://gazebosim.org/). This robot is based on the description model. Gazebo is ROS compatible simulation software. We can use this to simulate the exoskeleton in a real world with physics. Sensors and actuators can be modeled.
 
@@ -10,6 +16,3 @@ The package `march_control` is responsible for controlling the joints. This can 
 ### Launch ROS Control
 `roslaunch march_control march_control.launch` should always be launched to control the joints. Running `roslaunch march_control march_rqt.launch` in addition allows you to publish input for the controller.  
 
-## Install
-@todo test if this is needed
-`sudo apt-get install ros-kinetic-ros-control ros-kinetic-ros-controllers`
