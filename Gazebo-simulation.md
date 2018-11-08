@@ -5,7 +5,7 @@ sudo apt-get install ros-kinetic-ros-control ros-kinetic-ros-controllers ros-kin
 ```
 
 ### Launch Simulation
-`roslaunch march_gazebo march_world.launch` launches all nodes required to simulate a moving model. Running `roslaunch march_control march_rqt.launch` in addition allows you to publish input for the controller.  
+`roslaunch march_gazebo march_world.launch` launches all nodes required to simulate a moving model. For manual controlling the joints you can run `roslaunch march_control march_rqt.launch` in addition. This layout makes it easy to publish input on the controller topic.
 
 ## Gazebo
 The package `march_gazebo` spawns a robot in [Gazebo](http://gazebosim.org/). This robot is based on the description model. Gazebo is ROS compatible simulation software. We can use this to simulate the exoskeleton in a real world with physics. Sensors and actuators can be modeled.
