@@ -11,4 +11,5 @@
       * [[Installing and Configuring CLion]]
       * [[Build Process]]
     * [[Log severity levels]]
+    * [[ROS bag]]
 * [[Rejected Features]]
