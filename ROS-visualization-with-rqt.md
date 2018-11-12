@@ -14,7 +14,7 @@ This perspective contains all relevant information regarding the status of ros a
 - The console displays all ros_debug messages. For the meaning of the serverity levels, please check [[Log severity levels]]
 - Topic monitor allows you to view in real-time which messages are being send on a topic.
 - Process monitor shows the performance of each node, how much CPU and memory it takes.
-- Ros bag which allows capturing of all ros traffic and replaying it at a slower speed for debug purposes.
+- Ros bag which allows capturing of all ros traffic and replaying it at a slower speed for debug purposes.[[ROS bag]]
 ![ros_status](https://i.imgur.com/9HjY8Hi.png)
 
 #### ros_input
