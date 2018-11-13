@@ -10,6 +10,8 @@
     * **Starting out**
       * [[Installing and Configuring CLion]]
       * [[Build Process]]
+    * **File structure**
+      * [[Packages]]
     * [[Log severity levels]]
     * [[ROS bag]]
 * [[Rejected Features]]
