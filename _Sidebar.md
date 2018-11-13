@@ -4,6 +4,7 @@
   * [[Troubleshooting]]
   * **User guides**
     * [[Launching the exoskeleton]]
+      * [[Configuring the launchfile]]
     * [[ROS visualization with rqt]]
     * [[Gazebo simulation]]
   * **Developer guides**
