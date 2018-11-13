@@ -1,4 +1,4 @@
-// TODO rewrite after refactor of #49
+// TODO rewrite after refactor of [#49](/project-march/march-iv/issues/49)
 
 ## Introduction
 Our project is structured in several packages which all have specific responsibilities.  
