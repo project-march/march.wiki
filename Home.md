@@ -4,9 +4,6 @@
 
 This wiki contains all required knowledge to launch and develop our exoskeleton. Check the sidebar for topics of interest and don't be afraid to contact us at `software@projectmarch.nl` if you have any questions, suggestions or remarks!
 
-## FAQ
-If you have any questions, please refer to the [[FAQ]]. It contains the most frequently asked questions.
-
 ## Launching the exoskeleton
 If you are interested in launching the exoskeleton, please check the "User Guides" in the sidebar. They will guide you to the process of installing ROS and running the exoskeleton on your own machine!
 
@@ -15,3 +12,6 @@ If you are interested in launching the exoskeleton, please check the "User Guide
 
 If you are interested in further developing the exoskeleton, please check the "Developer Guides" in the sidebar. They contain all information required for developing.  
 If you have any questions, feel free to shoot us an email at `software@projectmarch.nl`!
+
+## FAQ
+If you have any questions, please refer to the [[FAQ]]. It contains the most frequently asked questions.
