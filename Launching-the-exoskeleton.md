@@ -46,4 +46,6 @@ Run the following command in a sourced terminal to launch ROS:
 roslaunch march_main main.launch
 ```
 
+It is possible to [[configure the launchfile|Configuring the launchfile]] by adding arguments to your command. 
+
 Congratulations! You should now have a working simulation of our exoskeleton!
