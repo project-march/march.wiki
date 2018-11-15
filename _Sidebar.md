@@ -6,6 +6,7 @@
     * [[Launching the exoskeleton]]
       * [[Passing arguments to the launchfile]]
     * [[ROS visualization with rqt]]
+      * [[ROS bag]]
     * [[Gazebo simulation]]
   * **Developer guides**
     * **Starting out**
@@ -14,5 +15,4 @@
     * **File structure**
       * [[Packages]]
     * [[Log severity levels]]
-    * [[ROS bag]]
 * [[Rejected Features]]
