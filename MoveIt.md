@@ -12,4 +12,4 @@
 
 ## Performance & Capabilities
 
-Calculate paths
+Calculate paths, document this on confluence?
