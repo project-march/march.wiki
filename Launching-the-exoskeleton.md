@@ -48,6 +48,6 @@ roslaunch march_main main.launch
 
 Congratulations! You should now have a working simulation of our exoskeleton!
 
-It is possible to [[configure the launchfile|Configuring the launchfile]] by adding arguments to your command. 
+It is possible to [[configure the launchfile|Passing arguments to the launchfile]] by adding arguments to your command. 
 
 
