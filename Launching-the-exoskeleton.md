@@ -40,7 +40,7 @@ catkin_make
 In order for catkin to know where your files are located, you have to provide a source. You do this with `source ~/path/to/your/repo/march-iv/march_ws/devel/setup.bash`.  
 This needs to be done for every new terminal you open, so it is advised to [add this command to your](https://answers.ros.org/question/87866/how-to-edit-the-bashrc-file/) `~/.bashrc`, which is an Ubuntu script ran every time a new terminal is started.
 
-## launch ROS
+## Launch ROS
 Run the following command in a sourced terminal to launch ROS:
 ```
 roslaunch march_main main.launch
