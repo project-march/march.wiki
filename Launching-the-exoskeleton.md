@@ -43,7 +43,7 @@ This needs to be done for every new terminal you open, so it is advised to [add 
 ## Launch ROS
 Run the following command in a sourced terminal to launch ROS:
 ```
-roslaunch march_main main.launch
+roslaunch march_launch march_iv.launch
 ```
 
 Congratulations! You should now have a working simulation of our exoskeleton!
