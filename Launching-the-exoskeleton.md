@@ -18,7 +18,7 @@ Enter `source /opt/ros/kinetic/setup.bash` to tell ROS where to look for source 
 ## Install Additional Dependencies
 Run this command in a terminal to install the ros-controllers needed for controlling the motors of the exoskeleton:
 ```
-sudo apt-get install ros-kinetic-ros-control ros-kinetic-ros-controllers ros-kinetic-gazebo-ros-control
+sudo apt-get install ros-kinetic-ros-control ros-kinetic-ros-controllers ros-kinetic-gazebo-ros-control ros-kinetic-executive-smash ros-kinetic-executive-smach-visualization
 ```
 ## Import the project
 To obtain a copy of the source code locally, clone the repository with Git.
