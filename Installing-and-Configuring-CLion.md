@@ -16,7 +16,7 @@ If there are no errors and the run is successful, everything is set-up correctly
 
 ## Fork the repository
 Launch CLion, and create a new project by clicking on `Check out from Version Control`, and select `Git`.  
-If you want to create a Pull Request, please fork the repository at `https://github.com/project-march/march-iv` and clone your own fork. Run in the `march_main` directory of the project the following command in your terminal
+If you want to create a Pull Request, please fork the repository at `https://github.com/project-march/march-iv` and clone your own fork. Run in the `march_ws` directory of the project the following command in your terminal
 ```
 catkin_make
 ```
