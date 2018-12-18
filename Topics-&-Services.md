@@ -1,1 +1,5 @@
-[Topics & Serices](https://github.com/project-march/march-iv/blob/503d7253abd7b2e12a975fb8ee848ca7ac05b494/march_ws/src/march_shared_resources/include/march_shared_resources/TopicNames.h)
+To prevent that this documentation gets out-date during development we only reference to the code:
+* The [Topics](https://github.com/project-march/march-iv/blob/develop/march_ws/src/march_shared_resources/include/march_shared_resources/TopicNames.h)
+* The [messages](https://github.com/project-march/march-iv/tree/develop/march_ws/src/march_shared_resources/msg) and [services](https://github.com/project-march/march-iv/tree/develop/march_ws/src/march_shared_resources/srv) send over the above topics.
+
+
