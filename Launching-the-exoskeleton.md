@@ -24,7 +24,7 @@ sudo apt-get install ros-kinetic-ros-control ros-kinetic-ros-controllers ros-kin
 To obtain a copy of the source code locally, clone the repository with Git.
 
 ```
-git clone https://github.com/project-march/march-iv
+git clone https://github.com/project-march/march-iv --recursive
 ```
 
 **Note**: If you are planning on creating a Pull Request, please fork the repository from `https://github.com/project-march/march-iv` and clone your own fork.
