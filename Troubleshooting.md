@@ -10,3 +10,8 @@ This means you probably didn't [source](http://wiki.ros.org/ROS/Tutorials/Instal
 Current problem:
 https://github.com/project-march/joint-control/tree/feature/test-environment
 Fix unknown
+
+## CLion unresolved references in python.
+- Make sure the CMake is loaded (open the top level CMake and click the warning if it's there).
+- Mark the `march_state_machine/src` as `Project Sources and Headers`.
+The issue should be resolved now and CLion should find its imports correctly.
