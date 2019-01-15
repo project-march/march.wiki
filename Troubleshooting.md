@@ -7,9 +7,15 @@ Error: By not providing "Findcatkin.cmake" in CMAKE_MODULE_PATH this project has
 This means you probably didn't [source](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment) ROS. If this is in CLion, you should launch CLion [this](https://github.com/project-march/march-iv/wiki/Installing-and-Configuring-CLion#source-the-source-files) way. 
 
 ## /usr/bin/ld: cannot find -l{package_name}
-Current problem:
-https://github.com/project-march/joint-control/tree/feature/test-environment
-Fix unknown
+Add the following code to the CMakeLists.txt:
+`
+set(sourcefiles
+        path_to_files/file.cpp
+        path_to_files/file.h
+        )
+
+add_library({package_name} ${sourcefiles})
+`
 
 ## CLion unresolved references in python.
 - Make sure the CMake is loaded (open the top level CMake and click the warning if it's there).
