@@ -8,14 +8,14 @@ This means you probably didn't [source](http://wiki.ros.org/ROS/Tutorials/Instal
 
 ## /usr/bin/ld: cannot find -l{package_name}
 Add the following code to the CMakeLists.txt:
-`
+```
 set(sourcefiles
         path_to_files/file.cpp
         path_to_files/file.h
         )
 
 add_library({package_name} ${sourcefiles})
-`
+```
 
 ## CLion unresolved references in python.
 - Make sure the CMake is loaded (open the top level CMake and click the warning if it's there).
