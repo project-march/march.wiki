@@ -100,7 +100,7 @@ The issue should be resolved now and CLion should find its imports correctly.
 change your cmake_build location to the build location used by ROS with the following steps:
 
 - Go to `File --> Settings --> Build, Execution, Deployment --> CMake`
-- Set the generation Path to `march_ws/build` and apply
+- Set the generation Path to `~/march-iv/march_ws/devel` and apply
 - Add the CMake option `-DCATKIN_DEVEL_PREFIX:PATH=~/march-iv/march_ws/devel`
 - Finally you should right-click on your top level CMakeList.txt file in CLion and select "Reload CMake Project"
 
