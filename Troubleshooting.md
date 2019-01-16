@@ -31,3 +31,7 @@ change your cmake_build location to the build location used by ROS with the foll
 - Finally you should right-click on your top level CMakeList.txt file in CLion and select "Reload CMake Project"
 
 Source: https://answers.ros.org/question/284786/setup-clion-with-ros/
+
+## Python tests can't import src files.
+Your package is probably setup correctly. Your `.py` files need to be in `<path_to_your_package>/src/<package_name>`
+Source: https://answers.ros.org/question/283140/how-to-import-python-modules-to-my-node/
