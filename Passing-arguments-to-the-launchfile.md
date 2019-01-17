@@ -11,7 +11,7 @@ roslaunch march_main main.launch
 To check which arguments are accepted by the launchfile:
 
 ```
-roslaunch march_main main.launch --ros-args
+roslaunch march_launch march_iv.launch --ros-args
 ```
 
 ### Example
