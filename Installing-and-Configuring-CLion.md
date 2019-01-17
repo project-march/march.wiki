@@ -4,7 +4,7 @@ You are welcome to use any IDE you want, but we won't be available for troublesh
 
 ## Install CLion
   * Download [CLion](https://www.jetbrains.com/clion/) and install.
-* Install compiler 
+* Install compiler, this option is only needed with Windows
   * Open CLion.
   * `ctrl + alt + s` (open settings).
   * Search for: `toolchains`.
