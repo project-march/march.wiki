@@ -4,7 +4,7 @@ As we want our code base to be future-proof, we have setup a strict build proces
 
 # Automated checks
 The following checks are automatically run by Travis, and you can run them locally with the file `./build.sh`. If your changes pass this check, it is nearly guaranteed to pass the Travis build.
-
+To run this you require to install some extra tools: `https://gist.github.com/Ishadijcks/27d6a5e742f982428810b5c9220499e6`
 ## Travis
 Travis is a tool which validates the builds process by installing ROS on a fresh machine and running all tests/checks to see if changes don't break the code.
 
