@@ -1,11 +1,18 @@
 ## Getting started
-This tutorial will show you how to run the exoskeleton on a fresh Ubuntu 16.04 machine.
+This tutorial will show you how to run the exoskeleton on a fresh Ubuntu 16.04 machine. You can either do a manual installation, or simply run our premade install script to save yourself some time.
 
 # Requirements
 - Ubuntu 16.04
 - Experience with Ubuntu and entering terminal commands
-- Git (`sudo apt-get install git`)
 
+# Install script
+Download this gist and place it in the folder where you want to clone the repository.
+https://gist.github.com/Ishadijcks/27d6a5e742f982428810b5c9220499e6
+Make it executable with `chmod +x ./march-install`.
+Run it with `./march-install`
+It will take around 10 minutes to fully install ROS and configure everything correctly.
+
+# Manual install
 ## Install ROS
 We use ROS Kinetic to connect the different parts of the robot.  
 Follow steps 1.2-1.5 from this tutorial on how to install ROS Kinetic (make sure to only install **ROS-Desktop**):
