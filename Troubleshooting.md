@@ -37,4 +37,4 @@ Your package is probably setup correctly. Your `.py` files need to be in `<path_
 Source: https://answers.ros.org/question/283140/how-to-import-python-modules-to-my-node/
 
 ## This file does not belong to any project target
-CLion gives the message: This file does not belong to any project target, code insight features might not work properly. Make sure the `CMakeLists` is set-up properly (add the file to add_executable). `Right-click` the `CMakeLists` and select `Reload CMake Project`.  
+CLion gives the message: This file does not belong to any project target, code insight features might not work properly. Make sure the `CMakeLists` is set-up properly (add the file to `add_executable`). `Right-click` the `CMakeLists` and select `Reload CMake Project`.  
