@@ -22,7 +22,7 @@ catkin_make
 ```
 
 ## Source the source files
-First make sure that you source catkin correctly, with the following command
+In case you haven't already, make sure that you source ROS correctly, with the following command
 ```
 source /opt/ros/kinetic/setup.bash
 ```
