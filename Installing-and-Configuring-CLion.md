@@ -22,6 +22,10 @@ catkin_make
 ```
 
 ## Source the source files
+First make sure that you source catkin correctly, with the following command
+```
+source /opt/ros/kinetic/setup.bash
+```
 In order for catkin to know where your files are located, you have to provide a source. You do this with `source ~/path/to/the/repo/march-iv/march_ws/devel/setup.bash`.  
 This needs to be done for every new terminal you start, so it is advised to [add this command to your](https://answers.ros.org/question/87866/how-to-edit-the-bashrc-file/) `~/.bashrc`, which is ran every time a new terminal is started.
 
