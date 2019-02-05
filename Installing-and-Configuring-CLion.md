@@ -20,6 +20,7 @@ If you want to create a Pull Request, please fork the repository at `https://git
 ```
 catkin_make
 ```
+However, sometimes catkin_make is building packages in the wrong order. A simple fix is to run `catkin_make` multiple times. Or use `catkin_make --pkg {packge_name}` to build a specific package, which is missing.
 
 ## Source the source files
 In case you haven't already, make sure that you source ROS correctly, with the following command
