@@ -8,8 +8,8 @@ This tutorial will show you how to run the exoskeleton on a fresh Ubuntu 16.04 m
 # Install script
 Download this gist and place it in the folder where you want to clone the repository.
 https://gist.github.com/Ishadijcks/27d6a5e742f982428810b5c9220499e6
-Make it executable with `chmod +x ./march-install`.
-Run it with `./march-install`
+Make it executable with `chmod +x ./march-install.sh`.
+Run it with `./march-install.sh`
 It will take around 10 minutes to fully install ROS and configure everything correctly.
 
 # Manual install
