@@ -39,6 +39,15 @@ source ~/path/to/the/repo/march-iv/march_ws/devel/setup.bash
 
 Put this in a `CLion.bash` file and make it executable with `sudo chmod +x CLion.bash`. After this you can [make it double-clickable](https://askubuntu.com/questions/138908/how-to-execute-a-script-just-by-double-clicking-like-exe-files-in-windows).
 
+## Give CLion sudo rights for the hardware-interface 
+Change Ubuntu settings to make an exception:
+- Type `sudo visudo` in a terminal.
+- Place the next line of code at the bottom of the file
+- `<your-username> ALL = NOPASSWD: /sbin/setcap`
+- `Ctrl + x` to exit
+- `Y` to confirm
+- `Enter` to save
+- Start CLion again
 
 ## Install the Hatchery Plugin
 It is advised to install the Hatchery Plugin as it has ROS support.  
