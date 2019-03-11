@@ -21,7 +21,7 @@ source opt/ros/kinetic/setup.bash
  ``` 
 But typing this every time is exhausting. Thus if this is a problem occurring in Clion, you should launch CLion [this](https://github.com/project-march/march-iv/wiki/Installing-and-Configuring-CLion#source-the-source-files) way. 
 
-If this doesn't work, the last resort is deleting the whole project. And installing it again by using this 
+If this doesn't work, the last resort is deleting the whole project. And installing it again by using the install script as described on [this](https://github.com/project-march/march-iv/wiki/Launching-the-exoskeleton) page.
 
 ## /usr/bin/ld: cannot find -l{package_name}
 Add the following code to the CMakeLists.txt:
