@@ -1,7 +1,7 @@
 If the project won't run for whatever reason, please try one of the solutions below to resolve the issue.  
 When nothing here works, feel free to submit an [issue](https://github.com/project-march/march-iv/issues/new)
 
-## Missing Findcatkin.cmake
+## Missing Findcatkin.cmake or Catkin_make is not installed
 Error: By not providing "Findcatkin.cmake" in CMAKE_MODULE_PATH this project has asked CMake to find a package configuration file provided by "catkin", but CMake did not find one.
 
 or
