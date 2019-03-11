@@ -6,7 +6,9 @@ Error: By not providing "Findcatkin.cmake" in CMAKE_MODULE_PATH this project has
 or
 Error: Catkin_make is not installed.
 
-This means you probably didn't [source](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment) ROS. If this is in CLion, you should launch CLion [this](https://github.com/project-march/march-iv/wiki/Installing-and-Configuring-CLion#source-the-source-files) way. 
+This means you probably didn't [source](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment) ROS. 
+You can check whether ROS is sourced the right way by typing the following command.  If this is in CLion, you should launch CLion [this](https://github.com/project-march/march-iv/wiki/Installing-and-Configuring-CLion#source-the-source-files) way. 
+ 
 
 ## /usr/bin/ld: cannot find -l{package_name}
 Add the following code to the CMakeLists.txt:
