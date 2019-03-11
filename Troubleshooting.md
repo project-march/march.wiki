@@ -13,7 +13,7 @@ You can check whether ROS is sourced the right way by typing the following comma
 ``` 
 echo $ROS_PACKAGE_PATH 
 ``` 
-This should give or something like that.
+This should give the following or something like that.
 ``` 
 /path/to/your/repo/march-iv/march_ws/src:/opt/ros/kinetic/share 
 ``` 
