@@ -7,9 +7,13 @@ or
 Error: Catkin_make is not installed.
 
 This means you probably didn't [source](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment) ROS. 
-You can check whether ROS is sourced the right way by typing the following command. ``` echo $ROS_PACKAGE_PATH ``` This should give ``` /path/to/your/repo/march-iv/march_ws/src:/opt/ros/kinetic/share ``` or something like that. 
- If this is in CLion, you should launch CLion [this](https://github.com/project-march/march-iv/wiki/Installing-and-Configuring-CLion#source-the-source-files) way. 
- 
+You can check whether ROS is sourced the right way by typing the following command. 
+``` echo $ROS_PACKAGE_PATH ``` 
+This should give 
+``` /path/to/your/repo/march-iv/march_ws/src:/opt/ros/kinetic/share ``` or something like that.
+Sourcing ROS by
+``` source opt/ros/kinetic/setup.bash ```
+should do the trick. But typing this every time is exhausting. Thus if this is a problem occurring in Clion, you should launch CLion [this](https://github.com/project-march/march-iv/wiki/Installing-and-Configuring-CLion#source-the-source-files) way. 
 
 ## /usr/bin/ld: cannot find -l{package_name}
 Add the following code to the CMakeLists.txt:
