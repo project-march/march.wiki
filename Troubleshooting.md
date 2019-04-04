@@ -74,9 +74,15 @@ When you get the following error. A solution could be to delete the build and de
 The following commands can be used:
 
 `cd ~/Documents/march-iv/march_ws/`
+
 `rm -rf build/`
+
 `rm -rf devel/`
+
 `source /opt/ros/kinetic/setup.bash`
+
 `./build.sh`
+
 `source ~/Documents/march-iv/march_ws/devel/setup.bash`
+
 `./build.sh`
