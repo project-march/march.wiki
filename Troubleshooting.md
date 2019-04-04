@@ -57,3 +57,9 @@ Source: https://answers.ros.org/question/283140/how-to-import-python-modules-to-
 
 ## This file does not belong to any project target
 CLion gives the message: This file does not belong to any project target, code insight features might not work properly. Make sure the `CMakeLists` is set-up properly (add the file to `add_executable`). `Right-click` the `CMakeLists` and select `Reload CMake Project`.  
+
+## Fatal error: march_shared_resources/Error.h: No such file or directory
+When you have deleted the build and devel folder and you try to catkin_make again. The error file from shared resources can't be found. March shared resources must be build before all other packages, because otherwise the cross dependencies will go wrong. To fix this build march_shared_resources first:
+`catkin_make --pkg march_shared_resources`
+Then you can `catkin_make` everything else.
+
