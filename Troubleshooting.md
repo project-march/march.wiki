@@ -65,11 +65,14 @@ Then you can `catkin_make` everything else.
 
 ## Find_package(catkin) failed
 When you get the following error. A solution could be to delete the build and devel folders and build them again (don't use catkin_make).
+
 `CMake Error at CMakeLists.txt:59 (message):`
  `find_package(catkin) failed.  catkin was neither found in the workspace nor`
  `in the CMAKE_PREFIX_PATH.  One reason may be that no ROS setup.sh was`
  `sourced before.`
+
 The following commands can be used:
+
 `cd ~/Documents/march-iv/march_ws/`
 `rm -rf build/`
 `rm -rf devel/`
