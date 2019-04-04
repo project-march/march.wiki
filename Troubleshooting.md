@@ -86,3 +86,7 @@ The following commands can be used:
 `source ~/Documents/march-iv/march_ws/devel/setup.bash`
 
 `./build.sh`
+
+`clion`
+
+If this still doesn't work. Close Clion again and `source devel/setup.bash` again for the right project. Note that two projects can't be opened by the terminal. So only one can be sourced and displayed in Clion at a time.
