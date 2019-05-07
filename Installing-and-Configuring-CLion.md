@@ -70,7 +70,7 @@ A copyright header in each file is mandatory to pass the build process.
 
 * `Settings -> Editor -> File and Code Templates`
 * Select Scheme: `Project`
-* Select `C++ Class Header`` under the `files` tab
+* Select `C++ Class Header` under the `files` tab
 * Replace the content with the following code:
 ```
 #parse("C File Header.h")
@@ -109,7 +109,7 @@ change your cmake_build location to the build location used by ROS with the foll
 
 - Go to `File --> Settings --> Build, Execution, Deployment --> CMake`
 - Set the generation Path to `/home/<username>/<link-to-the-repo>/march-iv/march_ws/devel` and apply
-- Add the CMake option `-DCATKIN_DEVEL_PREFIX:PATH= /home/<username>/<link-to-the-repo>/march-iv/march_ws/devel`
+- Add the CMake option `-DCATKIN_DEVEL_PREFIX:PATH=/home/<username>/<link-to-the-repo>/march-iv/march_ws/devel`
 - Finally you should right-click on your top level CMakeList.txt file in CLion and select "Reload CMake Project"
 
 Source: https://answers.ros.org/question/284786/setup-clion-with-ros/
