@@ -4,6 +4,11 @@ This tutorial will show you how to run the exoskeleton on a fresh Ubuntu 16.04 m
 # Requirements
 - Ubuntu 16.04
 - Experience with Ubuntu and entering terminal commands
+# Install script since may 2019
+Download `.rosinstall` file https://gist.github.com/Ishadijcks/ede0d44f04fd5c0abaea839e5b1bc950
+Download the `march_ws.sh` file https://gist.github.com/Ishadijcks/e10a3b0c2e8e027004969183e28b84d8
+Make it executable with `chmod +x ./march_ws.sh`.
+Run it with `./march_ws.sh`
 
 # Install script
 Download this gist and place it in the folder where you want to clone the repository.
