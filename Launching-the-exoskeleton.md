@@ -11,9 +11,13 @@ Download `.rosinstall` file https://gist.github.com/Ishadijcks/ede0d44f04fd5c0ab
 Download the `march_ws.sh` file https://gist.github.com/Ishadijcks/e10a3b0c2e8e027004969183e28b84d8.  
 Place both files in the same directory, in this directory the workspace is created.  
 Install tools needed to run:  
-``pip install --user catkin_lint  
-pip install --user catkin_tools_document  
-sudo apt-get install python-catkin-tools``  
+
+```bash
+pip install --user catkin_lint
+pip install --user catkin_tools_document
+sudo apt-get install python-catkin-tools
+``` 
+
 Make it executable with `chmod +x ./march_ws.sh`. Run it with `./march_ws.sh`
 
 # Manual install
@@ -29,7 +33,8 @@ Enter `source /opt/ros/kinetic/setup.bash` to tell ROS where to look for source 
 ### Install Additional Dependencies
 Run this command in a terminal to install the ros-controllers needed for controlling the motors of the exoskeleton:
 ```
-sudo apt-get install ros-kinetic-ros-control ros-kinetic-ros-controllers ros-kinetic-gazebo-ros-control ros-kinetic-executive-smach ros-kinetic-executive-smach-visualization ros-kinetic-moveit ros-kinetic-moveit-visual-tools
+sudo apt-get install ros-kinetic-ros-control ros-kinetic-ros-controllers ros-kinetic-gazebo-ros-control ros-kinetic-executive-smach ros-kinetic-executive-smach-visualization ros-kinetic-moveit ros-kinetic-moveit-visual-tools ros-kinetic-code-coverage
+
 ```
 ### Import the project
 To obtain a copy of the source code locally, clone the repository with Git.
