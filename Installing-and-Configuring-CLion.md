@@ -55,7 +55,7 @@ You can install Hatchery directly through the IDE, via `File | Settings | Plugin
 
 ## Setup auto-formatting in CLion
 Setting up a shortcut for auto-formatting code will save time when developing the exoskeleton. The styleguide check is mandatory for passing the build process.
-
+* Add .clang file to your workspace: https://gist.github.com/TimBuckers/e3fd46a4f889772577277413d6d484e0
 * Install clang-format with `sudo apt-get install -y clang-format-3.8`.
 * Go to `File->Settings->Preferences->Plugins` and search for `ClangFormatIJ`. Install this plugin.
 It installs the context menu to invoke locally installed clang-format for a file or for a selection.
