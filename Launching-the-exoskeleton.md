@@ -20,6 +20,16 @@ sudo apt-get install python-catkin-tools
 
 Make it executable with `chmod +x ./march_ws.sh`. Run it with `./march_ws.sh`
 
+## Toplevel CMakeLists.txt
+
+Because multiple repos are being used by our project a CMakeLists.txt needs to be used that uses the cmaklists of the underlying packages to build the whole system.  
+
+```bash
+cd ~/march_ws/src
+sudo ln -s /opt/ros/kinetic/share/catkin/cmake/toplevel.cmake CMakeLists.txt
+```
+Reload cmake using this newly made file.
+
 # Manual install
 ## Install ROS
 We use ROS Kinetic to connect the different parts of the robot.  
