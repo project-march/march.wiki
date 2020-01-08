@@ -16,7 +16,7 @@ If there are no errors and the run is successful, everything is set-up correctly
 
 ## Fork the repository
 Launch CLion, and create a new project by clicking on `VCS--> Check out from Version Control`, and select `Git`.  
-If you want to create a Pull Request, please fork the repository at `https://github.com/project-march/march-iv` and clone your own fork. Run in the `march_ws` directory of the project the following command in your terminal
+If you want to create a Pull Request, please fork the repository at `https://github.com/project-march/march` and clone your own fork. Run in the `march_ws` directory of the project the following command in your terminal
 ```
 catkin_make
 ```
@@ -25,9 +25,9 @@ However, sometimes catkin_make is building packages in the wrong order. A simple
 ## Source the source files
 In case you haven't already, make sure that you source ROS correctly, with the following command
 ```
-source /opt/ros/kinetic/setup.bash
+source /opt/ros/melodic/setup.bash
 ```
-In order for catkin to know where your files are located, you have to provide a source. You do this with `source ~/path/to/the/repo/march-iv/march_ws/devel/setup.bash`.  
+In order for catkin to know where your files are located, you have to provide a source. You do this with `source ~/path/to/workspace/devel/setup.bash`.  
 This needs to be done for every new terminal you start, so it is advised to [add this command to your](https://answers.ros.org/question/87866/how-to-edit-the-bashrc-file/) `~/.bashrc`, which is ran every time a new terminal is started.
 
 Unfortunately, this is also needed before you launch CLion. We provide a quick launchscript so you don't have to do it manually:
@@ -38,16 +38,6 @@ source ~/path/to/the/repo/march-iv/march_ws/devel/setup.bash
 ```
 
 Put this in a `CLion.bash` file and make it executable with `sudo chmod +x CLion.bash`. After this you can [make it double-clickable](https://askubuntu.com/questions/138908/how-to-execute-a-script-just-by-double-clicking-like-exe-files-in-windows).
-
-## Give CLion sudo rights for the hardware-interface 
-Change Ubuntu settings to make an exception:
-- Type `sudo visudo` in a terminal.
-- Place the next line of code at the bottom of the file
-- `<your-username> ALL = NOPASSWD: /sbin/setcap`
-- `Ctrl + x` to exit
-- `Y` to confirm
-- `Enter` to save
-- Start CLion again
 
 ## Install the Hatchery Plugin
 It is advised to install the Hatchery Plugin as it has ROS support.  
